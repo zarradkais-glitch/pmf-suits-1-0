@@ -1,0 +1,100 @@
+      "order": null
+    },
+    {
+      "name": "Youssef Sellami",
+      "case_id": 5,
+      "role": "Greffier",
+      "character": "Greffier",
+      "description": "Assure l'enregistrement des débats.",
+      "order": null
+    },
+    {
+      "name": "Skander Fatnassi",
+      "case_id": 5,
+      "role": "Procureur",
+      "character": "Procureur",
+      "description": "Représente l'État.",
+      "order": null
+    },
+    {
+      "name": "Khalil Khelifi",
+      "case_id": 5,
+      "role": "Procureur",
+      "character": "Procureur",
+      "description": "Représente l'État.",
+      "order": null
+    },
+    {
+      "name": "Abdelaziz Ben Nacef",
+      "case_id": 5,
+      "role": "Avocat de la Défense",
+      "character": "Avocat de la Défense",
+      "description": "Assure la défense du médecin.",
+      "order": null
+    },
+    {
+      "name": "Idriss Zaafouri",
+      "case_id": 5,
+      "role": "Avocat de la Défense",
+      "character": "Avocat de la Défense",
+      "description": "Assure la défense du médecin.",
+      "order": null
+    },
+    {
+      "name": "Fares Bettaieb",
+      "case_id": 5,
+      "role": "Accusé",
+      "character": "Jack Kevorkian",
+      "description": "Médecin et pathologiste américain.",
+      "order": 7
+    },
+    {
+      "name": "Farah Borgi",
+      "case_id": 5,
+      "role": "Témoin",
+      "character": "Janet Adkins",
+      "description": "Patiente américaine.",
+      "order": 6
+    },
+    {
+      "name": "Yassine Ben Ammar",
+      "case_id": 5,
+      "role": "Témoin",
+      "character": "Mary Anderson",
+      "description": "Proche fictive d'un ancien patient.",
+      "order": 3
+    },
+    {
+      "name": "Ines Boussaidi",
+      "case_id": 5,
+      "role": "Témoin",
+      "character": "Dr Janet Good",
+      "description": "Médecin.",
+      "order": 4
+    },
+    {
+      "name": "Ines Ammar",
+      "case_id": 5,
+      "role": "Expert",
+      "character": "Dr Michael Baden",
+      "description": "Médecin légiste américain et expert.",
+      "order": 5
+    },
+    {
+      "name": "Ismail Ben Cheikh",
+      "case_id": 5,
+      "role": "Témoin",
+      "character": "Thomas Miller",
+      "description": "Frère d'un patient décédé.",
+      "order": 1
+    },
+    {
+      "name": "Ali Daoud",
+      "case_id": 5,
+      "role": "Expert",
+      "character": "Dr Jacob Appel",
+      "description": "Médecin, avocat et spécialiste de bioéthique.",
+      "order": 2
+    }
+  ]
+}
