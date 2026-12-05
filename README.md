@@ -1,5 +1,3 @@
-# pmf-suits-1-0
-Dépôt officiel pour l'ensemble des sites du PMFSUITS 1.0.
 # PMF Suits 1.0 — portail des participants
 
 Application Streamlit du Barreau PMF permettant à chaque participant de retrouver son affectation, de consulter le programme et de découvrir les cinq dossiers.
