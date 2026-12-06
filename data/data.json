@@ -4,71 +4,89 @@
     "organizer": "Le Barreau PMF",
     "email": "lebarreau@ert.tn",
     "opening": {
-      "day": "Vendredi",
+      "day": "Vendredi 11 décembre 2026",
       "venue": "Hôtel Belvédère Fourati, Tunis",
       "time": "19h00 – 21h00",
-      "description": "Cérémonie d'ouverture, discours et buffet."
+      "description": "Cérémonie d'ouverture, discours, présentation des Cours et buffet networking.",
+      "schedule": [
+        [
+          "19h00 – 19h15",
+          "Ouverture des portes et installation"
+        ],
+        [
+          "19h15 – 20h00",
+          "Discours de bienvenue de la présidence, de la professeure référente et d'un avocat"
+        ],
+        [
+          "20h00 – 20h15",
+          "Présentation des différentes Cours"
+        ],
+        [
+          "20h15 – 20h50",
+          "Buffet et networking"
+        ],
+        [
+          "20h50 – 21h00",
+          "Début des départs et fin de la cérémonie"
+        ]
+      ]
     },
     "main_day": {
-      "day": "Samedi",
-      "venue": "Lycée Pierre Mendès France, Tunis"
+      "day": "Samedi 12 décembre 2026",
+      "venue": "Lycée Pierre-Mendès-France, Tunis"
     },
     "schedule": [
       [
         "08h30 – 08h55",
-        "Accueil et entrée des participants"
+        "Début des entrées des participants"
       ],
       [
-        "08h55 – 09h30",
-        "Explications des procédures et présentation en salle théâtre"
+        "09h00 – 09h30",
+        "Explications détaillées des procédures et présentation en salle de théâtre"
       ],
       [
-        "09h05 – 11h05",
+        "09h30 – 10h30",
         "Première session juridique"
       ],
       [
-        "11h05 – 11h15",
+        "10h30 – 10h45",
         "Pause"
       ],
       [
-        "11h15 – 12h00",
-        "Deuxième session juridique et feedbacks"
+        "10h45 – 11h45",
+        "Deuxième session juridique"
       ],
       [
-        "12h05 – 13h05",
+        "11h45 – 12h00",
+        "Feedbacks et conseils"
+      ],
+      [
+        "12h00 – 13h00",
         "Déjeuner"
       ],
       [
-        "13h05 – 14h25",
+        "13h00 – 14h00",
         "Troisième session juridique"
       ],
       [
-        "14h25 – 14h40",
-        "Pause"
+        "14h00 – 14h15",
+        "Petite pause"
       ],
       [
-        "14h40 – 16h00",
+        "14h15 – 15h15",
         "Dernière session judiciaire : réquisitoires et plaidoiries"
       ],
       [
-        "16h05 – 16h45",
-        "Délibérations des juges et pause"
+        "15h15 – 15h40",
+        "Pause et délibérations des juges"
+      ],
+      [
+        "15h45 – 16h45",
+        "Cérémonie de clôture en salle polyvalente : discours et remise des prix"
       ],
       [
         "16h45 – 17h00",
-        "Annonce du verdict, photo de groupe et fin du procès"
-      ],
-      [
-        "17h00 – 17h15",
-        "Cérémonie de clôture en salle théâtre"
-      ],
-      [
-        "17h15 – 17h35",
-        "Remise des prix"
-      ],
-      [
-        "17h35 – 18h00",
-        "Networking et départ des participants"
+        "Départ des participants"
       ]
     ]
   },
@@ -185,7 +203,7 @@
       "order": null
     },
     {
-      "name": "Khadija Ben Haj Yahia",
+      "name": "Skander Mahfoud",
       "case_id": 1,
       "role": "Accusé principal",
       "character": "Dominik Pelicourt",
@@ -321,7 +339,7 @@
       "order": 3
     },
     {
-      "name": "Lydia Meddeb",
+      "name": "Lamis Souli",
       "case_id": 2,
       "role": "Témoin",
       "character": "Capitaine William Proctor",
@@ -529,7 +547,7 @@
       "order": null
     },
     {
-      "name": "Linda Habassi",
+      "name": "Selima Drida",
       "case_id": 4,
       "role": "Procureur",
       "character": "Procureur",
